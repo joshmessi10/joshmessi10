@@ -26,9 +26,7 @@
 
 ---
 
-## About Me
-
-🌐 ![PROFILE](https://img.shields.io/badge/PROFILE-2563EB?style=flat-square)
+## 🌐 ![PROFILE](https://img.shields.io/badge/PROFILE-2563EB?style=flat-square)
 
 I am an **Electronic Engineer (Cum Laude)** and a **Computer Science & Artificial Intelligence student**. I enjoy designing and building software that connects intelligent algorithms with real-world applications.
 
