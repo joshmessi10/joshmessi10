@@ -46,9 +46,7 @@ I am currently deepening my knowledge of **AWS Cloud and Data Engineering**, whi
 
 <a id="projects"></a>
 
-## Projects
-
-🧩 ![PROJECTS](https://img.shields.io/badge/PROJECTS-7C3AED?style=flat-square)
+## 🧩 ![PROJECTS](https://img.shields.io/badge/PROJECTS-7C3AED?style=flat-square)
 
 A selection of projects across software engineering, artificial intelligence, web applications, and connected devices. They are grouped by domain rather than ranked.
 
@@ -205,9 +203,7 @@ An IoT alert system designed to detect kitchen risks through sensors and remote 
 ---
 <a id="certifications"></a>
 
-## Certifications & Learning
-
-🎓 ![LEARNING](https://img.shields.io/badge/LEARNING-0891B2?style=flat-square)
+## 🎓 ![LEARNING](https://img.shields.io/badge/LEARNING-0891B2?style=flat-square)
 
 I keep my additional training organized across **Cloud Computing, Data Engineering, Data Science, Artificial Intelligence, Deep Learning, Cybersecurity, Computer Networks, IoT, Embedded Systems, and Software Development**. Each credential links to its verification page.
 
@@ -328,9 +324,7 @@ Exploring emerging technologies, digital transformation, sustainability, and int
 
 <a id="technologies"></a>
 
-## Technologies & Tools
-
-⚙️ ![TECH STACK](https://img.shields.io/badge/TECH%20STACK-0F766E?style=flat-square)
+## ⚙️ ![TECH STACK](https://img.shields.io/badge/TECH%20STACK-0F766E?style=flat-square)
 
 A practical toolkit across programming, web and backend development, AI, cloud infrastructure, and connected hardware.
 
@@ -389,15 +383,9 @@ The paper presents the design and implementation of an IoT-based system for remo
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=joshmessi10&show_icons=true&theme=tokyonight&hide_border=true)
-
 ![GitHub Streak](https://streak-stats.demolab.com?user=joshmessi10&theme=tokyonight&hide_border=true)
 
 </div>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=joshmessi10&theme=tokyo-night&hide_border=true" alt="GitHub contribution activity graph" width="95%" />
-</p>
 
 ---
 
