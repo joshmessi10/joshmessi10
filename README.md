@@ -1,166 +1,195 @@
 <div align="center">
 
-# Josh Sebastián López Murcia
+<img src="assets/profile-banner.svg" alt="Josh López · Software Engineering, AI and Connected Systems" width="100%" />
 
-### Electronic Engineer · Computer Science & AI Student · Software Engineer
+### Electronic Engineer (Cum Laude) · Computer Science & AI Student · Software Engineer
 
-**Building software that connects intelligent systems, data, and the physical world.**
+**I build software that connects intelligent systems, data, and the physical world.**
+
+*Desarrollo software que conecta sistemas inteligentes, datos y el mundo físico.*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joshlopez1030/)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:joshlopezmurcia@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-joshmessi10-181717?style=flat-square&logo=github)](https://github.com/joshmessi10)
 
-[Español](#español) · [English](#english) · [Projects](#projects) · [Certifications](#certifications) · [Technologies](#technologies)
-
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=18&pause=1400&color=9FE870&center=true&vCenter=true&width=760&lines=Software+Engineering;Artificial+Intelligence+%26+Machine+Learning;Backend+%26+Full-Stack+Development;IoT%2C+Embedded+Systems+%26+Robotics" alt="Areas of work" />
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=18&pause=1400&color=A5E879&center=true&vCenter=true&width=760&lines=Software+Engineering;Artificial+Intelligence+%26+Machine+Learning;Backend+%26+Full-Stack+Development;IoT%2C+Embedded+Systems+%26+Robotics" alt="Areas of work" />
 
 </div>
 
 ---
 
-<a id="español"></a>
+## About Me
 
-## Sobre mí
+I am an **Electronic Engineer (Cum Laude)** and a **Computer Science & Artificial Intelligence student**. I enjoy designing and building software that connects intelligent algorithms with real-world applications.
 
-Soy **Ingeniero Electrónico (Cum Laude)** y estudiante de **Ciencias de la Computación e Inteligencia Artificial**. Me apasiona diseñar software que conecte algoritmos inteligentes con aplicaciones del mundo real.
+*Soy **Ingeniero Electrónico (Cum Laude)** y estudiante de **Ciencias de la Computación e Inteligencia Artificial**. Disfruto diseñar y construir software que conecta algoritmos inteligentes con aplicaciones del mundo real.*
 
-Mi trabajo y proyectos abarcan **desarrollo backend, arquitectura de software, aplicaciones web, cloud computing, ingeniería de datos, inteligencia artificial, visión por computador, IoT, sistemas embebidos y robótica**. Me interesa construir soluciones completas: comprender el problema, diseñar la arquitectura, implementar el software e integrarlo con los sistemas físicos cuando es necesario.
+My work spans **backend development, software architecture, web applications, cloud computing, data engineering, artificial intelligence, computer vision, IoT, embedded systems, and robotics**. I am interested in end-to-end engineering: understanding a problem, designing the architecture, implementing the software, and integrating it with physical systems when needed.
 
-Actualmente estoy profundizando en **AWS Cloud y Data Engineering**, así como en el diseño de soluciones escalables y basadas en datos.
+*Mi trabajo abarca **desarrollo backend, arquitectura de software, aplicaciones web, cloud computing, ingeniería de datos, inteligencia artificial, visión por computador, IoT, sistemas embebidos y robótica**. Me interesa la ingeniería de extremo a extremo: comprender un problema, diseñar la arquitectura, implementar el software e integrarlo con sistemas físicos cuando es necesario.*
 
-📚 Autor de publicación de investigación en IEEE y aprendiz constante, con formación complementaria demostrada mediante certificaciones de Cisco, AWS Academy, Google Cloud, IBM y DataCamp.
+I am currently deepening my knowledge of **AWS Cloud and Data Engineering**, while exploring scalable and data-driven solutions. I am also an IEEE research author and lifelong learner, with additional training from Cisco, AWS Academy, Google Cloud, IBM, and DataCamp.
 
-⚡ También conocido como **C4PT4IN CH405**.
+*Actualmente estoy profundizando en **AWS Cloud e ingeniería de datos**, mientras exploro soluciones escalables y basadas en datos. También soy autor de una publicación de investigación en IEEE y mantengo un aprendizaje continuo mediante formación de Cisco, AWS Academy, Google Cloud, IBM y DataCamp.*
 
-## Proyectos
+**Focus areas:** Software Engineering · Backend & Full-Stack · AI/ML · Data Engineering · IoT · Embedded Systems
 
-Proyectos agrupados por áreas de trabajo. Todos forman parte de mi experiencia de desarrollo; la organización facilita explorar distintos dominios, sin establecer una clasificación por importancia.
+---
 
-### Software, inteligencia artificial y aplicaciones
+<a id="projects"></a>
+
+## Projects
+
+A selection of projects across software engineering, artificial intelligence, web applications, and connected devices. They are grouped by domain rather than ranked.
+
+*Una selección de proyectos de ingeniería de software, inteligencia artificial, aplicaciones web y dispositivos conectados. Están agrupados por área, no por importancia.*
+
+### Software Engineering & Intelligent Applications
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### KAFE DevKit
+#### KAFE DevKit
 
-Ecosistema de desarrollo para Machine Learning basado en el lenguaje específico de dominio KAFE. El repositorio público contiene el lenguaje, su procesamiento con ANTLR y bibliotecas para construir y ejecutar soluciones de aprendizaje automático y profundo.
+A development ecosystem for Machine Learning built around KAFE, a domain-specific language. The public repository includes the language, its ANTLR-based processing, and libraries for building and running machine-learning workflows.
 
-**Tecnologías:** Python · ANTLR · DSL · Machine Learning
+*Entorno de desarrollo para Machine Learning basado en KAFE, un lenguaje específico de dominio. El repositorio público incluye el lenguaje, su procesamiento con ANTLR y bibliotecas para construir y ejecutar flujos de aprendizaje automático.*
 
-[Repositorio](https://github.com/joshmessi10/KAFE-Reloaded) · [Documentación](https://joshmessi10.github.io/KAFE-Reloaded/)
+**Stack:** Python · ANTLR · DSL · Machine Learning
 
-</td>
-<td width="50%" valign="top">
-
-### Laundrox — Sistema IoT para lavanderías
-
-Sistema full-stack para la activación, desactivación y monitoreo de lavadoras y secadoras. Integra un panel web, API backend, gestión de sesiones y pagos, y dispositivos ESP32 que se comunican con los equipos físicos para ejecutar y reportar operaciones.
-
-**Tecnologías:** React · FastAPI · MongoDB · ESP32 · IoT · Render
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### SalsasWings — Sistema de gestión para restaurante
-
-Plataforma de gestión operativa para un negocio de alitas. Permite registrar pedidos, monitorear la cocina en tiempo real, consultar ventas, administrar gastos y configurar el menú. Incluye integración con WhatsApp Business para automatizar la atención y recepción de pedidos, además de exportación de reportes a CSV y Google Sheets.
-
-**Tecnologías:** React 19 · Vite · FastAPI · SQLModel · SQLite/MySQL · WhatsApp Business API
+[Repository](https://github.com/joshmessi10/KAFE-Reloaded) · [Documentation](https://joshmessi10.github.io/KAFE-Reloaded/)
 
 </td>
 <td width="50%" valign="top">
 
-### [ActiveBreak](https://github.com/joshmessi10/ActiveBreakApp)
+#### Laundrox · Smart Laundry System
 
-Aplicación de escritorio multiplataforma que utiliza estimación de postura para promover pausas activas, seguimiento de hábitos, retos y analítica de actividad.
+A full-stack IoT system to activate, deactivate, and monitor washers and dryers. It connects a web dashboard and backend API with ESP32 controllers and physical machines, bringing equipment operations into a single management workflow.
 
-**Tecnologías:** Electron · TensorFlow.js · MoveNet · SQLite · Chart.js
+*Sistema IoT full-stack para activar, desactivar y monitorear lavadoras y secadoras. Conecta un panel web y una API backend con controladores ESP32 y equipos físicos, integrando su operación en un solo flujo de gestión.*
+
+**Stack:** React · FastAPI · MongoDB · ESP32 · IoT · Render
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### [Chess Game Online](https://github.com/joshmessi10/ChessGameOnline)
+#### SalsasWings · Restaurant Operations Platform
 
-Plataforma de ajedrez en línea con autenticación, gestión de amigos, emparejamiento y partidas sincronizadas en tiempo real.
+An operations platform for a wings restaurant: order management, a real-time kitchen monitor, sales and expense tracking, menu administration, and WhatsApp Business integration for customer service and orders. Includes CSV and Google Sheets reporting.
 
-**Tecnologías:** React · Vite · WebSockets · JWT · PostgreSQL
+*Plataforma operativa para un restaurante de alitas: gestión de pedidos, monitor de cocina en tiempo real, seguimiento de ventas y gastos, administración del menú e integración con WhatsApp Business para atención y pedidos. Incluye reportes en CSV y Google Sheets.*
 
-[Demo](https://chessgame-2q1s.onrender.com/)
+**Stack:** React 19 · Vite · FastAPI · SQLModel · SQLite/MySQL · WhatsApp Business API
 
 </td>
 <td width="50%" valign="top">
 
-### [Coin Detector](https://github.com/joshmessi10/CoinDetector)
+#### [ActiveBreak](https://github.com/joshmessi10/ActiveBreakApp)
 
-Aplicación Android que detecta monedas colombianas mediante visión por computador y calcula su valor a partir de sus características visuales.
+A cross-platform desktop application that uses pose estimation to encourage active breaks, habit tracking, challenges, and activity analytics.
 
-**Tecnologías:** Kotlin · Android · OpenCV
+*Aplicación de escritorio multiplataforma que utiliza estimación de postura para promover pausas activas, seguimiento de hábitos, retos y analítica de actividad.*
+
+**Stack:** Electron · TensorFlow.js · MoveNet · SQLite · Chart.js
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### [FromZero](https://github.com/joshmessi10/FromZero)
+#### [Chess Game Online](https://github.com/joshmessi10/ChessGameOnline)
 
-Simulador de una máquina de garra. Implementa programación orientada a objetos, arquitectura MVC y una máquina de estados finitos para modelar el comportamiento del sistema.
+An online chess platform featuring authentication, friend management, matchmaking, and real-time synchronized games.
 
-**Tecnologías:** JavaScript · HTML · CSS · OOP · FSM
+*Plataforma de ajedrez en línea con autenticación, gestión de amigos, emparejamiento y partidas sincronizadas en tiempo real.*
 
-[Demo](https://joshmessi10.github.io/FromZero/)
+**Stack:** React · Vite · WebSockets · JWT · PostgreSQL
+
+[Live demo](https://chessgame-2q1s.onrender.com/)
 
 </td>
 <td width="50%" valign="top">
 
-### [Dijkstra Web](https://github.com/joshmessi10/Dijkstra-Web)
+#### [Coin Detector](https://github.com/joshmessi10/CoinDetector)
 
-Aplicación interactiva para construir grafos, visualizar el algoritmo de Dijkstra y trabajar con estructuras y representaciones de grafos.
+An Android application that detects Colombian coins using computer vision and estimates their value from visual features.
 
-**Tecnologías:** JavaScript · Cytoscape.js · Graph Algorithms
+*Aplicación Android que detecta monedas colombianas mediante visión por computador y estima su valor a partir de sus características visuales.*
 
-[Demo](https://joshmessi10.github.io/Dijkstra-Web/)
+**Stack:** Kotlin · Android · OpenCV
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### [FromZero](https://github.com/joshmessi10/FromZero)
+
+A claw-machine simulator applying object-oriented programming, MVC architecture, and a finite-state machine to model system behavior.
+
+*Simulador de una máquina de garra que aplica programación orientada a objetos, arquitectura MVC y una máquina de estados finitos para modelar el comportamiento del sistema.*
+
+**Stack:** JavaScript · HTML · CSS · OOP · FSM
+
+[Live demo](https://joshmessi10.github.io/FromZero/)
+
+</td>
+<td width="50%" valign="top">
+
+#### [Dijkstra Web](https://github.com/joshmessi10/Dijkstra-Web)
+
+An interactive graph tool to build graphs and visualize Dijkstra’s shortest-path algorithm.
+
+*Herramienta interactiva para construir grafos y visualizar el algoritmo de caminos mínimos de Dijkstra.*
+
+**Stack:** JavaScript · Cytoscape.js · Graph Algorithms
+
+[Live demo](https://joshmessi10.github.io/Dijkstra-Web/)
 
 </td>
 </tr>
 </table>
 
-### Sistemas embebidos, IoT y dispositivos inteligentes
+### Embedded Systems, IoT & Smart Devices
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### [SmartWallet](https://github.com/joshmessi10/SmartWallet)
+#### [SmartWallet](https://github.com/joshmessi10/SmartWallet)
 
-Prototipo de billetera inteligente con conectividad BLE, alertas por desconexión, detección de caídas y recuperación de ubicación.
+A smart-wallet prototype with BLE connectivity, disconnection alerts, fall detection, and location recovery.
 
-**Tecnologías:** Android · C/C++ · BLE · GPS · Embedded Systems
+*Prototipo de billetera inteligente con conectividad BLE, alertas por desconexión, detección de caídas y recuperación de ubicación.*
+
+**Stack:** Android · C/C++ · BLE · GPS · Embedded Systems
 
 </td>
 <td width="50%" valign="top">
 
-### [SafeKitchen](https://github.com/joshmessi10/SafeKitchen)
+#### [SafeKitchen](https://github.com/joshmessi10/SafeKitchen)
 
-Sistema IoT de alerta para riesgos en cocina mediante sensores y notificaciones remotas.
+An IoT alert system designed to detect kitchen risks through sensors and remote notifications.
 
-**Tecnologías:** ESP32 · Raspberry Pi · MQTT · Node-RED · Ubidots
+*Sistema IoT de alerta para detectar riesgos en la cocina mediante sensores y notificaciones remotas.*
+
+**Stack:** ESP32 · Raspberry Pi · MQTT · Node-RED · Ubidots
 
 </td>
 </tr>
 </table>
 
 ---
-
 <a id="certifications"></a>
 
-## Certificaciones y formación complementaria
+## Certifications & Learning
 
-He reunido formación complementaria en **Cloud Computing, Data Engineering, Data Science, Artificial Intelligence, Deep Learning, Cybersecurity, Computer Networks, IoT, Embedded Systems y Software Development**. Mantengo las credenciales organizadas por temática para que sea posible consultar cada insignia y su verificación.
+I keep my additional training organized across **Cloud Computing, Data Engineering, Data Science, Artificial Intelligence, Deep Learning, Cybersecurity, Computer Networks, IoT, Embedded Systems, and Software Development**. Each credential links to its verification page.
+
+*He organizado mi formación complementaria en estas áreas. Cada credencial enlaza a su página de verificación.*
 
 <div align="center">
 
@@ -271,142 +300,86 @@ Exploring emerging technologies, digital transformation, sustainability, and int
 
 </details>
 
-**Credential collections:** [Credly profile](https://www.credly.com/users/josh-lopez) · [Google Cloud Skills Boost profile](https://www.cloudskillsboost.google/public_profiles/a12115e7-c6e7-407d-8937-e442202e9191)
+**Credential collections:** [Google Cloud Skills Boost profile](https://www.cloudskillsboost.google/public_profiles/a12115e7-c6e7-407d-8937-e442202e9191)
 
 ---
 
 <a id="technologies"></a>
 
-## Tecnologías y herramientas
+## Technologies & Tools
+
+A practical toolkit across programming, web and backend development, AI, cloud infrastructure, and connected hardware.
+
+*Herramientas para programación, desarrollo web y backend, inteligencia artificial, infraestructura cloud y hardware conectado.*
 
 ### Programming Languages
 
-<p align="center">
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/C%2FC++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white"/>
-</p>
+<p align="center"><img src="https://skillicons.dev/icons?i=python,cpp,java,js,kotlin&theme=dark" alt="Python, C++, Java, JavaScript and Kotlin"/></p>
 
 ### Web Development & Backend
 
-<p align="center">
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
-<img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white"/>
-<img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white"/>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-</p>
+<p align="center"><img src="https://skillicons.dev/icons?i=react,nodejs,fastapi,django,vite,html,css&theme=dark" alt="React, Node.js, FastAPI, Django, Vite, HTML and CSS"/></p>
 
 ### Data Science & Artificial Intelligence
 
-<p align="center">
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
-<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
-<img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white"/>
-</p>
+<p align="center"><img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn&theme=dark" alt="PyTorch, TensorFlow, OpenCV and scikit-learn"/></p>
 
 ### Cloud Computing & Databases
 
-<p align="center">
-<img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
-<img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white"/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-<img src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
-<img src="https://img.shields.io/badge/Amazon%20S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white"/>
-</p>
+<p align="center"><img src="https://skillicons.dev/icons?i=aws,gcp,docker,postgres,mongodb,mysql&theme=dark" alt="AWS, Google Cloud, Docker, PostgreSQL, MongoDB and MySQL"/></p>
 
 ### Embedded Systems & IoT
 
-<p align="center">
-<img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white"/>
-<img src="https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white"/>
-<img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white"/>
-<img src="https://img.shields.io/badge/Raspberry%20Pi-C51A4A?style=for-the-badge&logo=raspberrypi&logoColor=white"/>
-<img src="https://img.shields.io/badge/Bluetooth%20BLE-0082FC?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/MQTT-660066?style=for-the-badge"/>
-</p>
+<p align="center"><img src="https://skillicons.dev/icons?i=arduino,raspberrypi,cpp&theme=dark" alt="Arduino, Raspberry Pi and C++"/></p>
 
-### Engineering & Design Tools
+### Engineering & Development Tools
 
-<p align="center">
-<img src="https://img.shields.io/badge/Altium%20Designer-A5915F?style=for-the-badge&logo=altiumdesigner&logoColor=white"/>
-<img src="https://img.shields.io/badge/KiCad-314CB0?style=for-the-badge&logo=kicad&logoColor=white"/>
-<img src="https://img.shields.io/badge/MATLAB-F37726?style=for-the-badge&logo=mathworks&logoColor=white"/>
-<img src="https://img.shields.io/badge/TIA%20Portal-0078D7?style=for-the-badge"/>
-</p>
+<p align="center"><img src="https://skillicons.dev/icons?i=git,github,linux,vscode,unity,matlab&theme=dark" alt="Git, GitHub, Linux, VS Code, Unity and MATLAB"/></p>
 
-### Development Environment & Other Tools
-
-<p align="center">
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
-<img src="https://img.shields.io/badge/Android%20Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white"/>
-<img src="https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white"/>
-</p>
-
-## Publicación de investigación
+## Research Publication
 
 **Josh López, Julián Lozada, Marco Terán, Ana Cediel, Maria Camila Tole**, *“An IoT System for Telemedicine Utilizing Electrocardiogram Technology”*, 2023 IEEE Colombian Conference on Communications and Computing (COLCOM).
 
-[Consultar publicación en IEEE Xplore](https://ieeexplore.ieee.org/document/10334255)
+[Read on IEEE Xplore](https://ieeexplore.ieee.org/document/10334255)
 
-El trabajo presenta el diseño e implementación de un sistema basado en Internet de las Cosas (IoT) para la adquisición y visualización remota de señales electrocardiográficas.
+The paper presents the design and implementation of an IoT-based system for remote acquisition and visualization of electrocardiographic signals.
 
-### Aspectos destacados
+*El artículo presenta el diseño y la implementación de un sistema basado en IoT para la adquisición y visualización remota de señales electrocardiográficas.*
 
-- **Monitoreo basado en IoT:** adquisición y visualización remota de señales ECG mediante una arquitectura conectada.
-- **Adquisición de señales:** captura de señales electrocardiográficas mediante electrodos ubicados en las extremidades del usuario.
-- **Acondicionamiento:** amplificación y filtrado analógico para obtener lecturas de calidad.
-- **Comunicación cliente-servidor:** transmisión de datos mediante comunicación por sockets entre un ESP32 y una Raspberry Pi.
-- **Acceso web en tiempo real:** envío de datos a un servidor central para análisis y visualización desde un navegador.
-- **Evaluación remota:** apoyo al seguimiento de la actividad cardíaca a distancia.
+**Technical highlights**
+
+- **IoT-based monitoring:** remote acquisition and visualization of ECG signals through a connected architecture.
+- **Signal acquisition:** electrocardiographic signal capture using electrodes placed on the user's limbs.
+- **Signal conditioning:** analog amplification and filtering to obtain reliable readings.
+- **Client-server communication:** socket-based data transmission between an ESP32 and a Raspberry Pi.
+- **Real-time web access:** data delivery to a central server for analysis and browser-based visualization.
+- **Remote assessment:** support for remote cardiac activity monitoring.
+
+*Aspectos técnicos: monitoreo ECG mediante IoT; adquisición de señales con electrodos en las extremidades; amplificación y filtrado analógico; transmisión por sockets entre ESP32 y Raspberry Pi; y visualización web desde un servidor central.*
+
+---
 
 ## GitHub Activity
 
 <div align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=joshmessi10&show_icons=true&hide_border=true&rank_icon=github&theme=transparent&title_color=9FE870&icon_color=9FE870&text_color=9AA4B2" alt="GitHub statistics"/>
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com?user=joshmessi10&hide_border=true&theme=transparent&ring=9FE870&fire=9FE870&currStreakLabel=9FE870" alt="Contribution streak"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=joshmessi10&show_icons=true&hide_border=true&rank_icon=github&theme=transparent&title_color=A5E879&icon_color=A5E879&text_color=C1C9C0" alt="GitHub statistics"/>
+<img height="165" src="https://github-readme-streak-stats.herokuapp.com?user=joshmessi10&hide_border=true&theme=transparent&ring=A5E879&fire=A5E879&currStreakLabel=A5E879" alt="Contribution streak"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=joshmessi10&layout=compact&hide_border=true&theme=transparent&title_color=A5E879&text_color=C1C9C0" alt="Most used languages"/>
 </div>
 
 <div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=joshmessi10&bg_color=00000000&color=9AA4B2&line=9FE870&point=9FE870&area=true&hide_border=true" alt="GitHub activity graph" width="95%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=joshmessi10&bg_color=00000000&color=C1C9C0&line=A5E879&point=A5E879&area=true&hide_border=true" alt="GitHub activity graph" width="95%"/>
 </div>
 
 ---
 
-<a id="english"></a>
+<div align="center">
 
-## English
-
-I am an **Electronic Engineer (Cum Laude)** and **Computer Science & Artificial Intelligence student**, passionate about designing software that bridges intelligent algorithms and real-world applications.
-
-My work and projects span **backend development, software architecture, web applications, cloud computing, data engineering, artificial intelligence, computer vision, IoT, embedded systems, and robotics**. Recent projects include **Laundrox**, an IoT laundry-machine control and monitoring system, and **SalsasWings**, a restaurant operations platform with WhatsApp ordering automation. I enjoy building end-to-end solutions: understanding the problem, designing the architecture, implementing the software, and integrating it with physical systems when needed.
-
-I am currently expanding my knowledge of **AWS Cloud and Data Engineering**, while exploring scalable and data-driven solutions.
-
-I am also an IEEE research author and lifelong learner, with additional training and credentials from Cisco, AWS Academy, Google Cloud, IBM, and DataCamp.
-
-**Areas of interest:** Software Engineering · Backend Development · AI/ML Engineering · Data Engineering · IoT Systems
+**Always learning. Always building.**  
+*Siempre aprendiendo. Siempre construyendo.*
 
 [LinkedIn](https://www.linkedin.com/in/joshlopez1030/) · [Email](mailto:joshlopezmurcia@gmail.com) · [GitHub](https://github.com/joshmessi10)
 
----
-
-<div align="center">
-
-*See the world, face dangers, break through walls, reach out to others, find yourself, and feel.*  
-*That's the purpose of life.*  
-— **The Secret Life of Walter Mitty**
+<sub>“See the world, face dangers, break through walls, reach out to others, find yourself, and feel.” — The Secret Life of Walter Mitty</sub>
 
 </div>
