@@ -4,9 +4,17 @@
 
 ### Electronic Engineer (Cum Laude) · Computer Science & AI Student · Software Engineer
 
-**I build software that connects intelligent systems, data, and the physical world.**
+**I build software that connects**
 
-*Desarrollo software que conecta sistemas inteligentes, datos y el mundo físico.*
+![Intelligent Systems](https://img.shields.io/badge/Intelligent%20Systems-7C3AED?style=flat-square) ![Data](https://img.shields.io/badge/Data-2563EB?style=flat-square) ![The Physical World](https://img.shields.io/badge/The%20Physical%20World-0F766E?style=flat-square)
+
+*Desarrollo software que conecta* **sistemas inteligentes**, **datos** y **el mundo físico**.
+
+<div align="center">
+
+![SOFTWARE](https://img.shields.io/badge/SOFTWARE-2563EB?style=flat-square) ![AI & DATA](https://img.shields.io/badge/AI%20&%20DATA-7C3AED?style=flat-square) ![CLOUD](https://img.shields.io/badge/CLOUD-0891B2?style=flat-square) ![IOT & HARDWARE](https://img.shields.io/badge/IOT%20&%20HARDWARE-0F766E?style=flat-square) ![RESEARCH](https://img.shields.io/badge/RESEARCH-B45309?style=flat-square)
+
+</div>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joshlopez1030/)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:joshlopezmurcia@gmail.com)
@@ -19,6 +27,8 @@
 ---
 
 ## About Me
+
+🌐 ![PROFILE](https://img.shields.io/badge/PROFILE-2563EB?style=flat-square)
 
 I am an **Electronic Engineer (Cum Laude)** and a **Computer Science & Artificial Intelligence student**. I enjoy designing and building software that connects intelligent algorithms with real-world applications.
 
@@ -40,6 +50,8 @@ I am currently deepening my knowledge of **AWS Cloud and Data Engineering**, whi
 
 ## Projects
 
+🧩 ![PROJECTS](https://img.shields.io/badge/PROJECTS-7C3AED?style=flat-square)
+
 A selection of projects across software engineering, artificial intelligence, web applications, and connected devices. They are grouped by domain rather than ranked.
 
 *Una selección de proyectos de ingeniería de software, inteligencia artificial, aplicaciones web y dispositivos conectados. Están agrupados por área, no por importancia.*
@@ -56,7 +68,8 @@ A development ecosystem for Machine Learning built around KAFE, a domain-specifi
 
 *Entorno de desarrollo para Machine Learning basado en KAFE, un lenguaje específico de dominio. El repositorio público incluye el lenguaje, su procesamiento con ANTLR y bibliotecas para construir y ejecutar flujos de aprendizaje automático.*
 
-**Stack:** Python · ANTLR · DSL · Machine Learning
+**Stack**  
+![Python](https://img.shields.io/badge/Python-334155?style=flat-square) ![ANTLR](https://img.shields.io/badge/ANTLR-334155?style=flat-square) ![DSL](https://img.shields.io/badge/DSL-334155?style=flat-square) ![Machine Learning](https://img.shields.io/badge/Machine%20Learning-334155?style=flat-square)
 
 [Repository](https://github.com/joshmessi10/KAFE-Reloaded) · [Documentation](https://joshmessi10.github.io/KAFE-Reloaded/)
 
@@ -69,7 +82,8 @@ A full-stack IoT system to activate, deactivate, and monitor washers and dryers.
 
 *Sistema IoT full-stack para activar, desactivar y monitorear lavadoras y secadoras. Conecta un panel web y una API backend con controladores ESP32 y equipos físicos, integrando su operación en un solo flujo de gestión.*
 
-**Stack:** React · FastAPI · MongoDB · ESP32 · IoT · Render
+**Stack**  
+![React](https://img.shields.io/badge/React-334155?style=flat-square) ![FastAPI](https://img.shields.io/badge/FastAPI-334155?style=flat-square) ![MongoDB](https://img.shields.io/badge/MongoDB-334155?style=flat-square) ![ESP32](https://img.shields.io/badge/ESP32-334155?style=flat-square) ![IoT](https://img.shields.io/badge/IoT-334155?style=flat-square) ![Render](https://img.shields.io/badge/Render-334155?style=flat-square)
 
 </td>
 </tr>
@@ -82,7 +96,8 @@ An operations platform for a wings restaurant: order management, a real-time kit
 
 *Plataforma operativa para un restaurante de alitas: gestión de pedidos, monitor de cocina en tiempo real, seguimiento de ventas y gastos, administración del menú e integración con WhatsApp Business para atención y pedidos. Incluye reportes en CSV y Google Sheets.*
 
-**Stack:** React 19 · Vite · FastAPI · SQLModel · SQLite/MySQL · WhatsApp Business API
+**Stack**  
+![React 19](https://img.shields.io/badge/React%2019-334155?style=flat-square) ![Vite](https://img.shields.io/badge/Vite-334155?style=flat-square) ![FastAPI](https://img.shields.io/badge/FastAPI-334155?style=flat-square) ![SQLModel](https://img.shields.io/badge/SQLModel-334155?style=flat-square) ![SQLite/MySQL](https://img.shields.io/badge/SQLite/MySQL-334155?style=flat-square) ![WhatsApp Business API](https://img.shields.io/badge/WhatsApp%20Business%20API-334155?style=flat-square)
 
 </td>
 <td width="50%" valign="top">
@@ -93,7 +108,8 @@ A cross-platform desktop application that uses pose estimation to encourage acti
 
 *Aplicación de escritorio multiplataforma que utiliza estimación de postura para promover pausas activas, seguimiento de hábitos, retos y analítica de actividad.*
 
-**Stack:** Electron · TensorFlow.js · MoveNet · SQLite · Chart.js
+**Stack**  
+![Electron](https://img.shields.io/badge/Electron-334155?style=flat-square) ![TensorFlow.js](https://img.shields.io/badge/TensorFlow.js-334155?style=flat-square) ![MoveNet](https://img.shields.io/badge/MoveNet-334155?style=flat-square) ![SQLite](https://img.shields.io/badge/SQLite-334155?style=flat-square) ![Chart.js](https://img.shields.io/badge/Chart.js-334155?style=flat-square)
 
 </td>
 </tr>
@@ -106,7 +122,8 @@ An online chess platform featuring authentication, friend management, matchmakin
 
 *Plataforma de ajedrez en línea con autenticación, gestión de amigos, emparejamiento y partidas sincronizadas en tiempo real.*
 
-**Stack:** React · Vite · WebSockets · JWT · PostgreSQL
+**Stack**  
+![React](https://img.shields.io/badge/React-334155?style=flat-square) ![Vite](https://img.shields.io/badge/Vite-334155?style=flat-square) ![WebSockets](https://img.shields.io/badge/WebSockets-334155?style=flat-square) ![JWT](https://img.shields.io/badge/JWT-334155?style=flat-square) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-334155?style=flat-square)
 
 [Live demo](https://chessgame-2q1s.onrender.com/)
 
@@ -119,7 +136,8 @@ An Android application that detects Colombian coins using computer vision and es
 
 *Aplicación Android que detecta monedas colombianas mediante visión por computador y estima su valor a partir de sus características visuales.*
 
-**Stack:** Kotlin · Android · OpenCV
+**Stack**  
+![Kotlin](https://img.shields.io/badge/Kotlin-334155?style=flat-square) ![Android](https://img.shields.io/badge/Android-334155?style=flat-square) ![OpenCV](https://img.shields.io/badge/OpenCV-334155?style=flat-square)
 
 </td>
 </tr>
@@ -132,7 +150,8 @@ A claw-machine simulator applying object-oriented programming, MVC architecture,
 
 *Simulador de una máquina de garra que aplica programación orientada a objetos, arquitectura MVC y una máquina de estados finitos para modelar el comportamiento del sistema.*
 
-**Stack:** JavaScript · HTML · CSS · OOP · FSM
+**Stack**  
+![JavaScript](https://img.shields.io/badge/JavaScript-334155?style=flat-square) ![HTML](https://img.shields.io/badge/HTML-334155?style=flat-square) ![CSS](https://img.shields.io/badge/CSS-334155?style=flat-square) ![OOP](https://img.shields.io/badge/OOP-334155?style=flat-square) ![FSM](https://img.shields.io/badge/FSM-334155?style=flat-square)
 
 [Live demo](https://joshmessi10.github.io/FromZero/)
 
@@ -145,7 +164,8 @@ An interactive graph tool to build graphs and visualize Dijkstra’s shortest-pa
 
 *Herramienta interactiva para construir grafos y visualizar el algoritmo de caminos mínimos de Dijkstra.*
 
-**Stack:** JavaScript · Cytoscape.js · Graph Algorithms
+**Stack**  
+![JavaScript](https://img.shields.io/badge/JavaScript-334155?style=flat-square) ![Cytoscape.js](https://img.shields.io/badge/Cytoscape.js-334155?style=flat-square) ![Graph Algorithms](https://img.shields.io/badge/Graph%20Algorithms-334155?style=flat-square)
 
 [Live demo](https://joshmessi10.github.io/Dijkstra-Web/)
 
@@ -165,7 +185,8 @@ A smart-wallet prototype with BLE connectivity, disconnection alerts, fall detec
 
 *Prototipo de billetera inteligente con conectividad BLE, alertas por desconexión, detección de caídas y recuperación de ubicación.*
 
-**Stack:** Android · C/C++ · BLE · GPS · Embedded Systems
+**Stack**  
+![Android](https://img.shields.io/badge/Android-334155?style=flat-square) ![C/C++](https://img.shields.io/badge/C/C++-334155?style=flat-square) ![BLE](https://img.shields.io/badge/BLE-334155?style=flat-square) ![GPS](https://img.shields.io/badge/GPS-334155?style=flat-square) ![Embedded Systems](https://img.shields.io/badge/Embedded%20Systems-334155?style=flat-square)
 
 </td>
 <td width="50%" valign="top">
@@ -176,7 +197,8 @@ An IoT alert system designed to detect kitchen risks through sensors and remote 
 
 *Sistema IoT de alerta para detectar riesgos en la cocina mediante sensores y notificaciones remotas.*
 
-**Stack:** ESP32 · Raspberry Pi · MQTT · Node-RED · Ubidots
+**Stack**  
+![ESP32](https://img.shields.io/badge/ESP32-334155?style=flat-square) ![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-334155?style=flat-square) ![MQTT](https://img.shields.io/badge/MQTT-334155?style=flat-square) ![Node-RED](https://img.shields.io/badge/Node--RED-334155?style=flat-square) ![Ubidots](https://img.shields.io/badge/Ubidots-334155?style=flat-square)
 
 </td>
 </tr>
@@ -186,6 +208,8 @@ An IoT alert system designed to detect kitchen risks through sensors and remote 
 <a id="certifications"></a>
 
 ## Certifications & Learning
+
+🎓 ![LEARNING](https://img.shields.io/badge/LEARNING-0891B2?style=flat-square)
 
 I keep my additional training organized across **Cloud Computing, Data Engineering, Data Science, Artificial Intelligence, Deep Learning, Cybersecurity, Computer Networks, IoT, Embedded Systems, and Software Development**. Each credential links to its verification page.
 
@@ -308,6 +332,8 @@ Exploring emerging technologies, digital transformation, sustainability, and int
 
 ## Technologies & Tools
 
+⚙️ ![TECH STACK](https://img.shields.io/badge/TECH%20STACK-0F766E?style=flat-square)
+
 A practical toolkit across programming, web and backend development, AI, cloud infrastructure, and connected hardware.
 
 *Herramientas para programación, desarrollo web y backend, inteligencia artificial, infraestructura cloud y hardware conectado.*
@@ -338,6 +364,8 @@ A practical toolkit across programming, web and backend development, AI, cloud i
 
 ## Research Publication
 
+📄 ![RESEARCH](https://img.shields.io/badge/RESEARCH-B45309?style=flat-square)
+
 **Josh López, Julián Lozada, Marco Terán, Ana Cediel, Maria Camila Tole**, *“An IoT System for Telemedicine Utilizing Electrocardiogram Technology”*, 2023 IEEE Colombian Conference on Communications and Computing (COLCOM).
 
 [Read on IEEE Xplore](https://ieeexplore.ieee.org/document/10334255)
@@ -362,14 +390,16 @@ The paper presents the design and implementation of an IoT-based system for remo
 ## GitHub Activity
 
 <div align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=joshmessi10&show_icons=true&hide_border=true&rank_icon=github&theme=transparent&title_color=A5E879&icon_color=A5E879&text_color=C1C9C0" alt="GitHub statistics"/>
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com?user=joshmessi10&hide_border=true&theme=transparent&ring=A5E879&fire=A5E879&currStreakLabel=A5E879" alt="Contribution streak"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=joshmessi10&layout=compact&hide_border=true&theme=transparent&title_color=A5E879&text_color=C1C9C0" alt="Most used languages"/>
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=joshmessi10&show_icons=true&theme=tokyonight&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=joshmessi10&theme=tokyonight&hide_border=true)
+
 </div>
 
-<div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=joshmessi10&bg_color=00000000&color=C1C9C0&line=A5E879&point=A5E879&area=true&hide_border=true" alt="GitHub activity graph" width="95%"/>
-</div>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=joshmessi10&theme=tokyo-night&hide_border=true" alt="GitHub contribution activity graph" width="95%" />
+</p>
 
 ---
 
